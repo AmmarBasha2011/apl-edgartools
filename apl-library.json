@@ -1,20 +1,20 @@
 {
-  "name": "edgartools",
-  "package": "edgartools",
-  "version": "1.0.0",
-  "title": "مكتبة edgartools — مكتبة edgar للغة APL للغة APL",
-  "description": "مكتبة edgar للغة APL. كلمات عربية للغة APL تلف حزمة edgar.",
-  "entry": "edgartools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "edgartools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "edgartools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-edgartools"
+ "name": "edgartools",
+ "package": "edgartools",
+ "version": "1.0.0",
+ "title": "مكتبة edgartools للغة APL",
+ "description": "مكتبة edgar للغة APL. كلمات عربية للغة APL تلف حزمة edgar.",
+ "entry": "edgartools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "edgartools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "edgartools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-edgartools"
 }
